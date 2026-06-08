@@ -55,9 +55,9 @@
     "canonicalize": "^2.0.0"
   },
   "devDependencies": {
-    "@types/node": "^20.0.0",
+    "@types/node": "^20.19.42",
     "typescript": "^5.4.0",
-    "vitest": "^3.0.0"
+    "vitest": "^3.2.6"
   },
   "publishConfig": {
     "access": "public",
